@@ -16,6 +16,8 @@
   klipler (izinli). Depo yok. Ayrıntılar ve kullanıcının zevki: `projeler/gta-klipler.md`.
 - **Discord benzeri uygulama** — `D:\dc`. Arkadaşlarla sesli/görüntülü görüşme, ekran paylaşımı,
   kanal/grup. Temel: Sharkord (MIT) üstüne geliştirme. Ayrıntılar: `projeler/discord.md`.
+- **Jöle Blok** — Godot 4.7.2, özgün 8×8 blok bulmaca, yüzlü küpler, 9 tatlı teması. `D:\block`,
+  depo `block` (dal: main). Ayrıntılar: `projeler/jole-blok.md`.
 
 ## Depolar (GitHub: fehmikalmaoglu-svg)
 Bir projede çalışırken yalnızca o projenin deposunu `add_repo` ile oturuma ekle ve kullan.
@@ -25,6 +27,7 @@ Bir projede çalışırken yalnızca o projenin deposunu `add_repo` ile oturuma 
 | `Canli-Game` | gizli | Canlı Oyun Atölyesi — kaynak kod |
 | `Game-Canli` | açık | Canlı Oyun Atölyesi — sürümler (Releases) |
 | `kargola` | gizli | Kargola |
+| `block` | açık | Jöle Blok |
 | `claude-beyin` | açık | Bu beyin deposu |
 | `shorts` | açık | Henüz tanımlanmadı (kısa video?) |
 | `Video-MD-agents` | açık | Henüz tanımlanmadı (video ajanları?) |
@@ -57,6 +60,8 @@ Kullanıcının verdiği hazır araçlar. Gerektiğinde ilgili projede kullan.
 - GTA klipleri: 2 iş yapıldı, 2. bölüm klibi onaylandı. Sıradaki: yeni videoda aynı film tarzıyla devam.
 - Discord (dc): Repo araştırıldı, Sharkord seçildi. Sıradaki: Sharkord'u `D:\dc`'ye alıp yerelde çalıştırmak
   (`projeler/discord.md` > "Sıradaki işler").
+- Jöle Blok: 4 arka plan bekleniyor (dondurma, makaron, donut, akide; promptlar verildi).
+  Sonra: oyun içi kayıt, Android dışa aktarımı, zorluk eğrisi (`projeler/jole-blok.md` > "Durum").
 
 ## Tamamlananlar
 - 2026-11-30: Beyin sistemi kuruldu (CLAUDE.md + BEYIN.md).
@@ -68,3 +73,4 @@ Kullanıcının verdiği hazır araçlar. Gerektiğinde ilgili projede kullan.
 - 2026-11-30: GitHub depoları listesi beyne eklendi.
 - 2026-11-30: Yararlı dış depolar (skill/MCP araçları) beyne eklendi.
 - 2026-11-30: superpowers + context7 oyun depolarına (ciftlik, kargola, Canli-Game) eklendi.
+- 2026-11-30: Jöle Blok projesi beyne eklendi.
