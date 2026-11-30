@@ -26,8 +26,13 @@
 - ciftlik: v0.25.0 çıktı. Sıradaki adım henüz seçilmedi; seçenekler `projeler/ciftlik.md` > "Sıradaki fikirler".
 - Canlı Oyun: v1.0.6 yayında. Gerçek yayında test, tam test koşusu ve lisans testleri bekliyor
   (`projeler/canli-oyun.md` > "Bekleyenler").
-- Kargola: v0.2.0 çıktı (grafik paketi, Şimşek Ekspres, exe simgesi, ayrı geliştirme kayıt klasörü).
-  Sıradaki adım seçilmedi. Bekleyen: kurulum imzasız
+- Kargola (EN SON, 2026-11-30 devredildi): v0.2.0 GitHub'da ön sürüm olarak yayında (grafik paketi:
+  gök ışığı + SSIL + malzemeler + kameraya göre gölge; 3. firma "Şimşek Ekspres"; exe simgesi;
+  geliştirme sürümü `%APPDATA%\Kargola-Gelistirme` klasörünü kullanır). Depo `D:\e-ticaret`, main temiz,
+  etiket v0.2.0. Kurulum bilgisayarda elle denenmedi. Sıradaki adım seçilmedi: seçenekler kurulumu
+  deneme, oyunda HD'de gözle kontrol (akşam biraz daha koyu), kurulumu imzalama.
+- Beyin deposu: `BASLA.md` (komut listesi) sadece `claude/laughing-keller-klnuhz` dalında; main'de yok.
+  Diğer dal `claude/brave-shannon-tlllm6` (Jöle Blok). Dallar main'de birleştirilmeli (onay bekliyor).
   (`projeler/kargola.md` > "Bekleyenler").
 - GTA klipleri: 2 iş yapıldı, 2. bölüm klibi onaylandı. Sıradaki: yeni videoda aynı film tarzıyla devam.
 - Discord (dc): Repo araştırıldı, Sharkord seçildi. Sıradaki: Sharkord'u `D:\dc`'ye alıp yerelde çalıştırmak
