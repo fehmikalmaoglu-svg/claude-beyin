@@ -41,6 +41,7 @@ Kullanıcının verdiği hazır araçlar. Gerektiğinde ilgili projede kullan.
 | `microsoft/playwright-mcp` | Tarayıcıyı/arayüzü otomatik kullanma ve test etme MCP'si | Canlı Oyun (Electron arayüzü), dc (web arayüzü) |
 | `mattpocock/skills` | Matt Pocock'un Claude skill'leri (TypeScript ağırlıklı) | dc (Sharkord, TypeScript), Canlı Oyun |
 | `luongnv89/claude-howto` | Claude Code kullanım rehberi ve örnekleri | Kurulum/ayar soruları |
+- Kurulu: `ciftlik`, `kargola`, `Canli-Game` depolarına superpowers (`.claude/settings.json`) ve context7 (`.mcp.json`, anahtarsız) eklendi; dal `claude/brave-shannon-tlllm6`, ana dala birleştirilmedi.
 
 ## Tercihler ve kararlar
 - "Bir şey yapma" dediğinde hiçbir şeye dokunma.
@@ -66,3 +67,4 @@ Kullanıcının verdiği hazır araçlar. Gerektiğinde ilgili projede kullan.
 - 2026-11-30: Discord benzeri uygulama (dc) özeti beyne eklendi.
 - 2026-11-30: GitHub depoları listesi beyne eklendi.
 - 2026-11-30: Yararlı dış depolar (skill/MCP araçları) beyne eklendi.
+- 2026-11-30: superpowers + context7 oyun depolarına (ciftlik, kargola, Canli-Game) eklendi.
