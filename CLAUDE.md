@@ -5,12 +5,15 @@ her şey `BEYIN.md` içinde özet olarak tutulur.
 
 ## Sohbet başında
 1. `BEYIN.md` dosyasını oku. Geçmiş sohbetleri tarama; bilgi buradadır.
-2. "Devam eden işler" bölümünde bir iş varsa kullanıcıya tek cümleyle
+2. Hangi proje üzerinde çalışılacaksa `projeler/<proje>.md` dosyasını da
+   oku (örn. `projeler/ciftlik.md`). Diğer projelerin dosyalarını okuma.
+3. "Devam eden işler" bölümünde bir iş varsa kullanıcıya tek cümleyle
    hatırlat: "En son X üzerinde kalmıştık, devam edelim mi?"
 
 ## Sohbet sırasında
-- Kullanıcı hakkında kalıcı bir şey öğrenirsen (tercih, proje, karar),
-  `BEYIN.md`'ye kısa bir madde olarak ekle. Uzun kopyalama yapma, özetle.
+- Kullanıcı hakkında kalıcı bir şey öğrenirsen (tercih, karar),
+  `BEYIN.md`'ye kısa bir madde olarak ekle. Projeye özel ayrıntılar
+  (sürümler, kurallar, fikirler) `projeler/<proje>.md` dosyasına gider. Uzun kopyalama yapma, özetle.
 - Her cevabın en sonuna sohbet sağlığı göstergesini koy (aşağıda).
 
 ## Sohbet sağlığı göstergesi
