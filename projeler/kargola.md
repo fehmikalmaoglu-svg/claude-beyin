@@ -4,9 +4,10 @@
 - Godot 4.7.2, GDScript. Yerel: `D:\e-ticaret`
 - Depo: `fehmikalmaoglu-svg/kargola` (gizli), dal `main`.
 - Testler: `godot --headless --path . --script res://tests/test_runner.gd` (99 test geçiyor).
-- Şu anki sürüm: **v0.2.0** (GitHub Release, ön sürüm, kurulum 52,6 MB).
+- Şu anki sürüm: **v0.3.0** (GitHub Release, ön sürüm, kurulum 52,6 MB).
   Sürüm geçmişi: v0.1.0 ilk erken erişim; v0.2.0 grafik paketi (gök ışığı, SSIL, malzemeler,
-  gölge mesafesi), Şimşek Ekspres, exe simgesi, ayrı geliştirme kayıt klasörü.
+  gölge mesafesi), Şimşek Ekspres, exe simgesi, ayrı geliştirme kayıt klasörü;
+  v0.3.0 oyuncu profili (erkek/kadın, depo adı), öğretici, yeni logo/simge, akşam ışığı düzeltmesi.
   Depo gizli olduğu için sadece erişimi olanlar indirebilir.
 
 ## Görsel ve varlıklar

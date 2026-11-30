@@ -11,7 +11,7 @@
   sürümler: `Game-Canli` Releases. Şu an v1.0.6.
   Ayrıntılar: `projeler/canli-oyun.md` (o projede çalışırken oku).
 - **Kargola** — İzometrik 3D depo ve kargo yönetim oyunu (Godot 4.7.2). Depo `kargola` (gizli).
-  Şu an v0.1.0 erken erişim. Ayrıntılar: `projeler/kargola.md`.
+  Şu an v0.3.0 erken erişim. Ayrıntılar: `projeler/kargola.md`.
 - **GTA 6 dublaj klipleri** — `D:\videolar` içindeki Türkçe dublaj bölümlerinden film tarzı kısa
   klipler (izinli). Depo yok. Ayrıntılar ve kullanıcının zevki: `projeler/gta-klipler.md`.
 - **Discord benzeri uygulama** — `D:\dc`. Arkadaşlarla sesli/görüntülü görüşme, ekran paylaşımı,
@@ -26,11 +26,10 @@
 - ciftlik: v0.25.0 çıktı. Sıradaki adım henüz seçilmedi; seçenekler `projeler/ciftlik.md` > "Sıradaki fikirler".
 - Canlı Oyun: v1.0.6 yayında. Gerçek yayında test, tam test koşusu ve lisans testleri bekliyor
   (`projeler/canli-oyun.md` > "Bekleyenler").
-- Kargola (EN SON, 2026-11-30 devredildi): v0.2.0 GitHub'da ön sürüm olarak yayında (grafik paketi:
-  gök ışığı + SSIL + malzemeler + kameraya göre gölge; 3. firma "Şimşek Ekspres"; exe simgesi;
-  geliştirme sürümü `%APPDATA%\Kargola-Gelistirme` klasörünü kullanır). Depo `D:\e-ticaret`, main temiz,
-  etiket v0.2.0. 2026-11-30: akşam ışığı düzeltildi; yeni oyuncu profili (ad, erkek/kadın, depo adı) + 7 adımlı öğretici + logo (Claude Design: https://claude.ai/artifact/RxPdR7g1KEZsXGud1xUjGq) eklendi (main'de, henüz sürüm çıkmadı). Kurulum bilgisayarda
-  elle denenmedi. Sıradaki adım seçilmedi: seçenekler v0.3.0 çıkarma (profil, öğretici, logo, yeni simge hazır), kurulumu deneme, imzalama.
+- Kargola (EN SON, 2026-11-30): v0.3.0 GitHub'da ön sürüm olarak yayında (profil: ad, erkek/kadın, depo adı;
+  7 adımlı öğretici; yeni logo ve exe simgesi; akşam ışığı düzeltildi). Depo `D:\e-ticaret`, main temiz, etiket v0.3.0.
+  Kurulum ve yeni oyuncu akışı bilgisayarda elle denenmedi. Sıradaki adım seçilmedi: seçenekler kurulumu ve
+  profili elle deneme, kurulumu imzalama.
 - Beyin deposu: `BASLA.md` (komut listesi) sadece `claude/laughing-keller-klnuhz` dalında; main'de yok.
   Diğer dal `claude/brave-shannon-tlllm6` (Jöle Blok). Dallar main'de birleştirilmeli (onay bekliyor).
   (`projeler/kargola.md` > "Bekleyenler").
