@@ -15,6 +15,9 @@
 - **GTA 6 dublaj klipleri** — `D:\videolar` içindeki Türkçe dublaj bölümlerinden film tarzı kısa
   klipler (izinli). Depo yok. Ayrıntılar ve kullanıcının zevki: `projeler/gta-klipler.md`.
 
+- **Short Motoru** — Kayıttan dikey Short/klip kuran kurgu motoru (Python + Node + HyperFrames).
+  Depo `shorts` (açık). Ayrıntılar: `projeler/shorts.md`.
+
 ## Tercihler ve kararlar
 - "Bir şey yapma" dediğinde hiçbir şeye dokunma.
 - Büyük dosya/klasör silmeden önce boyutunu söyle ve onay al.
@@ -34,3 +37,4 @@
 - 2026-11-30: Canlı Oyun Atölyesi özeti (v1.0.5–v1.0.6) beyne eklendi.
 - 2026-11-30: Kargola özeti (v0.1.0) beyne eklendi.
 - 2026-11-30: GTA 6 dublaj klipleri özeti beyne eklendi.
+- 2026-11-30: shorts deposu kontrol edildi, özeti beyne eklendi.
