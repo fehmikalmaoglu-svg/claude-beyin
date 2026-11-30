@@ -15,7 +15,7 @@
 - **GTA 6 dublaj klipleri** — `D:\videolar` içindeki Türkçe dublaj bölümlerinden film tarzı kısa
   klipler (izinli). Depo yok. Ayrıntılar ve kullanıcının zevki: `projeler/gta-klipler.md`.
 
-- **Short Motoru** — Kayıttan dikey Short/klip kuran kurgu motoru (Python + Node + HyperFrames).
+- **Short Motoru** — Furkan Cavlak'ın açık kaynak (MIT) projesinin kullanıcı tarafından değiştirilmiş hâli. Kayıttan dikey Short/klip kuran kurgu motoru (Python + Node + HyperFrames).
   Depo `shorts` (açık). Ayrıntılar: `projeler/shorts.md`.
 
 ## Tercihler ve kararlar

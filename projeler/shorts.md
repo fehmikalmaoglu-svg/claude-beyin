@@ -1,5 +1,7 @@
 # Short Motoru (shorts)
 
+- Kaynak: Furkan Cavlak'ın açık kaynak (MIT) projesi; kullanıcı üzerinde değişiklik yaptı.
+  MIT gereği LICENSE'taki Furkan Cavlak adı ve lisans metni kalmalı (silme).
 - Depo: `fehmikalmaoglu-svg/shorts` (AÇIK/public). Tek commit: "Short motoru: ilk yükleme" (2026-11-30).
 - Ne: Ham oyun/yayın kaydından dikey Short ve klip kuran kurgu motoru. Görüntü üretmez;
   kurguyu kullanıcının Claude Code ajanı HyperFrames + GSAP ile kod olarak yazar,
@@ -13,4 +15,4 @@
 ## Kontrol (2026-11-30)
 - Tüm .py dosyaları derleniyor, tüm .js dosyaları sözdizimi kontrolünden geçti.
 - Gizli anahtar/belirteç bulunmadı. `tarzim/`, `referans/`, `panel/isler/` gitignore'da.
-- Dikkat: LICENSE ve README "Furkan Cavlak" adını taşıyor; commit e-postası herkese açık.
+- LICENSE/README'deki "Furkan Cavlak" adı doğru (asıl yapan). Commit e-postası herkese açık.
