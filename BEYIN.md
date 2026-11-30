@@ -26,9 +26,8 @@
 - ciftlik: v0.25.0 çıktı. Sıradaki adım henüz seçilmedi; seçenekler `projeler/ciftlik.md` > "Sıradaki fikirler".
 - Canlı Oyun: v1.0.6 yayında. Gerçek yayında test, tam test koşusu ve lisans testleri bekliyor
   (`projeler/canli-oyun.md` > "Bekleyenler").
-- Kargola: v0.1.0 çıktı. main'e push edildi (9676227): 3. firma adı "Şimşek Ekspres", exe simgesi,
-  geliştirme için ayrı kayıt klasörü, grafik paketi (gök ışığı, SSIL, malzemeler, gölge). Sıradaki:
-  v0.2.0 sürümü. Bekleyen: kurulum imzasız
+- Kargola: v0.2.0 çıktı (grafik paketi, Şimşek Ekspres, exe simgesi, ayrı geliştirme kayıt klasörü).
+  Sıradaki adım seçilmedi. Bekleyen: kurulum imzasız
   (`projeler/kargola.md` > "Bekleyenler").
 - GTA klipleri: 2 iş yapıldı, 2. bölüm klibi onaylandı. Sıradaki: yeni videoda aynı film tarzıyla devam.
 - Discord (dc): Repo araştırıldı, Sharkord seçildi. Sıradaki: Sharkord'u `D:\dc`'ye alıp yerelde çalıştırmak
