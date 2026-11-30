@@ -26,10 +26,13 @@
 - ciftlik: v0.25.0 çıktı. Sıradaki adım henüz seçilmedi; seçenekler `projeler/ciftlik.md` > "Sıradaki fikirler".
 - Canlı Oyun: v1.0.6 yayında. Gerçek yayında test, tam test koşusu ve lisans testleri bekliyor
   (`projeler/canli-oyun.md` > "Bekleyenler").
-- Kargola (EN SON, 2026-11-30): v0.3.0 GitHub'da ön sürüm olarak yayında (profil: ad, erkek/kadın, depo adı;
-  7 adımlı öğretici; yeni logo ve exe simgesi; akşam ışığı düzeltildi). Depo `D:\e-ticaret`, main temiz, etiket v0.3.0.
-  Kurulum ve yeni oyuncu akışı bilgisayarda elle denenmedi. Sıradaki adım seçilmedi: seçenekler kurulumu ve
-  profili elle deneme, kurulumu imzalama.
+- Kargola (EN SON, 2026-11-30 devredildi): v0.3.0 GitHub'da ön sürüm olarak yayında. Bu sohbette yapılanlar:
+  akşam ışığı düzeltildi; yeni oyuncu profili (ad, erkek/kadın karakter, depo adı; tabelada ve üst barda);
+  7 adımlı öğretici (sağ üst kart, atlanabilir); Claude Design'da logo (https://claude.ai/artifact/RxPdR7g1KEZsXGud1xUjGq,
+  "A · Hızlı kutu" seçildi) ve ondan exe/kurulum simgesi. Depo `D:\e-ticaret`, main temiz, etiket v0.3.0, 99 test geçiyor.
+  Kontrol araçları: `tools/daylight_shots.gd`, `tools/profile_shots.gd`, simge üretimi `tools/make_icons.gd`.
+  Elle denenmedi: kurulum ve yeni oyuncu akışı. Sıradaki adım seçilmedi; seçenekler: kurulumu ve profili elle
+  deneme, kurulumu imzalama, öğreticide hedefi 3B'de gösterme (ok/vurgu).
 - Beyin deposu: `BASLA.md` (komut listesi) sadece `claude/laughing-keller-klnuhz` dalında; main'de yok.
   Diğer dal `claude/brave-shannon-tlllm6` (Jöle Blok). Dallar main'de birleştirilmeli (onay bekliyor).
   (`projeler/kargola.md` > "Bekleyenler").
