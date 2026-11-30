@@ -12,9 +12,12 @@
   Ayrıntılar: `projeler/canli-oyun.md` (o projede çalışırken oku).
 - **Kargola** — İzometrik 3D depo ve kargo yönetim oyunu (Godot 4.7.2). Depo `kargola` (gizli).
   Şu an v0.1.0 erken erişim. Ayrıntılar: `projeler/kargola.md`.
+- **GTA 6 dublaj klipleri** — `D:\videolar` içindeki Türkçe dublaj bölümlerinden film tarzı kısa
+  klipler (izinli). Depo yok. Ayrıntılar ve kullanıcının zevki: `projeler/gta-klipler.md`.
 
 ## Tercihler ve kararlar
 - "Bir şey yapma" dediğinde hiçbir şeye dokunma.
+- Büyük dosya/klasör silmeden önce boyutunu söyle ve onay al.
 - Push'tan önce deponun gizli/açık durumunu ve diff'te gizli bilgi (anahtar, belirteç) olmadığını kontrol et.
 
 ## Devam eden işler
@@ -23,9 +26,11 @@
   (`projeler/canli-oyun.md` > "Bekleyenler").
 - Kargola: v0.1.0 çıktı. Bekleyenler: "Üçüncü Firma (TBD)" adı, exe simgesi, ayrı kayıt klasörü
   (`projeler/kargola.md` > "Bekleyenler").
+- GTA klipleri: 2 iş yapıldı, 2. bölüm klibi onaylandı. Sıradaki: yeni videoda aynı film tarzıyla devam.
 
 ## Tamamlananlar
 - 2026-11-30: Beyin sistemi kuruldu (CLAUDE.md + BEYIN.md).
 - 2026-11-30: ciftlik projesinin v0.23–v0.25 özeti beyne eklendi.
 - 2026-11-30: Canlı Oyun Atölyesi özeti (v1.0.5–v1.0.6) beyne eklendi.
 - 2026-11-30: Kargola özeti (v0.1.0) beyne eklendi.
+- 2026-11-30: GTA 6 dublaj klipleri özeti beyne eklendi.
