@@ -25,6 +25,8 @@
 - Sipariş listesi sırası: üzerinde çalışılan → yeni → rampadakiler.
 
 ## Oyun kuralları
+- Kargo firmaları: Martı Kargo (sv. 1, mavi), Çınar Lojistik (sv. 2, yeşil),
+  Şimşek Ekspres (sv. 5, mor; kod kimliği `yeni`, kayıt uyumu için değişmedi).
 - Teslim saati = kargo alım saati: sipariş geldikten en az 90 dk
   (`order_prep_minutes`) sonraki ilk alım. Firma o gün kapandıysa ertesi
   güne kalır; gece gecikme sayılmaz.
@@ -52,7 +54,6 @@
 - `verify_ui.gd`, `verify_save_flow.gd`, `verify_truck_load.gd`, `perf_probe.gd`
 
 ## Bekleyenler
-- "Üçüncü Firma (TBD)" geçici adı değişmeli (5. seviyede açılıyor).
 - `Kargola.exe` simgesi hâlâ Godot simgesi (rcedit gerekiyor); kısayol ve
   kurulumda Kargola simgesi var.
 - Kurulum imzasız (SmartScreen uyarısı).
