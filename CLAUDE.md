@@ -32,6 +32,13 @@ Bu bir tahmindir; Claude tam bağlam boyutunu ölçemez.
 - **"devam et"**: "Devam eden işler"deki en son işi al ve sürdür.
 - **"hatırla: ..."**: Verilen bilgiyi `BEYIN.md`'ye ekle, commit + push.
 - **"beyni göster"**: `BEYIN.md`'nin kısa özetini ver.
+- **"projeler"**: Tüm projeleri tek satırlık durumlarıyla listele.
+- **"proje: <ad>"**: `projeler/<ad>.md`'yi oku ve o projeye geç.
+- **"bekleyenler"**: Tüm bekleyen işleri ve yaklaşan tarihleri listele.
+- **"depoları kontrol et"**: GitHub depolarını beyindeki listeyle karşılaştır, eksiği ekle.
+
+Komutların tam listesi ve başka depolarda sohbete başlama yolu: `BASLA.md`.
+Yeni bir komut eklenirse hem buraya hem `BASLA.md`'ye yaz.
 
 ## Kaydetme
 `BEYIN.md`'yi her değiştirdiğinde commit at ve push et; yoksa bulut
