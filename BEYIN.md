@@ -10,6 +10,8 @@
 - **Canlı Oyun Atölyesi** — TikTok canlı yayın oyunları (Electron). Kaynak: `Canli-Game` (gizli),
   sürümler: `Game-Canli` Releases. Şu an v1.0.6.
   Ayrıntılar: `projeler/canli-oyun.md` (o projede çalışırken oku).
+- **Kargola** — İzometrik 3D depo ve kargo yönetim oyunu (Godot 4.7.2). Depo `kargola` (gizli).
+  Şu an v0.1.0 erken erişim. Ayrıntılar: `projeler/kargola.md`.
 
 ## Tercihler ve kararlar
 - "Bir şey yapma" dediğinde hiçbir şeye dokunma.
@@ -19,8 +21,11 @@
 - ciftlik: v0.25.0 çıktı. Sıradaki adım henüz seçilmedi; seçenekler `projeler/ciftlik.md` > "Sıradaki fikirler".
 - Canlı Oyun: v1.0.6 yayında. Gerçek yayında test, tam test koşusu ve lisans testleri bekliyor
   (`projeler/canli-oyun.md` > "Bekleyenler").
+- Kargola: v0.1.0 çıktı. Bekleyenler: "Üçüncü Firma (TBD)" adı, exe simgesi, ayrı kayıt klasörü
+  (`projeler/kargola.md` > "Bekleyenler").
 
 ## Tamamlananlar
 - 2026-11-30: Beyin sistemi kuruldu (CLAUDE.md + BEYIN.md).
 - 2026-11-30: ciftlik projesinin v0.23–v0.25 özeti beyne eklendi.
 - 2026-11-30: Canlı Oyun Atölyesi özeti (v1.0.5–v1.0.6) beyne eklendi.
+- 2026-11-30: Kargola özeti (v0.1.0) beyne eklendi.
