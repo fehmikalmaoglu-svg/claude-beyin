@@ -17,6 +17,20 @@
 - **Discord benzeri uygulama** — `D:\dc`. Arkadaşlarla sesli/görüntülü görüşme, ekran paylaşımı,
   kanal/grup. Temel: Sharkord (MIT) üstüne geliştirme. Ayrıntılar: `projeler/discord.md`.
 
+## Depolar (GitHub: fehmikalmaoglu-svg)
+Bir projede çalışırken yalnızca o projenin deposunu `add_repo` ile oturuma ekle ve kullan.
+| Depo | Görünürlük | Proje / amaç |
+|---|---|---|
+| `ciftlik` | açık | ciftlik (Çiftliğim 3D) |
+| `Canli-Game` | gizli | Canlı Oyun Atölyesi — kaynak kod |
+| `Game-Canli` | açık | Canlı Oyun Atölyesi — sürümler (Releases) |
+| `kargola` | gizli | Kargola |
+| `claude-beyin` | açık | Bu beyin deposu |
+| `shorts` | açık | Henüz tanımlanmadı (kısa video?) |
+| `Video-MD-agents` | açık | Henüz tanımlanmadı (video ajanları?) |
+| `Stickman-Story-Skill` | gizli | Henüz tanımlanmadı (çöp adam hikâye skill'i?) |
+- GTA klipleri ve Discord (dc) için depo yok; dosyalar kullanıcının bilgisayarında (`D:\`).
+
 ## Tercihler ve kararlar
 - "Bir şey yapma" dediğinde hiçbir şeye dokunma.
 - Büyük dosya/klasör silmeden önce boyutunu söyle ve onay al.
@@ -39,3 +53,4 @@
 - 2026-11-30: Kargola özeti (v0.1.0) beyne eklendi.
 - 2026-11-30: GTA 6 dublaj klipleri özeti beyne eklendi.
 - 2026-11-30: Discord benzeri uygulama (dc) özeti beyne eklendi.
+- 2026-11-30: GitHub depoları listesi beyne eklendi.
