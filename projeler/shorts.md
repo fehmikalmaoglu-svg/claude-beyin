@@ -16,3 +16,8 @@
 - Tüm .py dosyaları derleniyor, tüm .js dosyaları sözdizimi kontrolünden geçti.
 - Gizli anahtar/belirteç bulunmadı. `tarzim/`, `referans/`, `panel/isler/` gitignore'da.
 - LICENSE/README'deki "Furkan Cavlak" adı doğru (asıl yapan). Commit e-postası herkese açık.
+- Asıl depo: `furkancavlak/claude-shorts-editor`. Kullanıcının değişikliği: 4 Windows kurulum dosyası
+  (`KUR.cmd`, `KUR2.cmd`, `kur.ps1`, `kur2.ps1`). Diğer farklar sadece satır sonu (CRLF).
+  Not: KUR.cmd ve KUR2.cmd aynı (ikisi de kur2.ps1'i açıyor); kur.ps1'i açan .cmd yok.
+- 2026-11-30: README'ye uyarlama notu + .gitignore'a kurulum günlükleri eklendi,
+  `claude/laughing-keller-klnuhz` dalına push edildi (main'e henüz alınmadı).
