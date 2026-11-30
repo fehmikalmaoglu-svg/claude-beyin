@@ -2,6 +2,7 @@
 
 ## Kullanıcı hakkında
 - Türkçe konuşur, cevaplar Türkçe olmalı.
+- Videolarda kendi klon sesini kullanır (Chatterbox Multilingual).
 - GitHub hesabı: fehmikalmaoglu-svg
 
 ## Projeler
@@ -17,6 +18,10 @@
 
 - **Short Motoru** — Furkan Cavlak'ın açık kaynak (MIT) projesinin kullanıcı tarafından değiştirilmiş hâli. Kayıttan dikey Short/klip kuran kurgu motoru (Python + Node + HyperFrames).
   Depo `shorts` (açık). Ayrıntılar: `projeler/shorts.md`.
+- **Çöp Adam Hikâyeleri** — Bilal Turan'ın MIT stickman skill'inin değiştirilmiş hâli; seslendirmeli
+  çöp adam Short'ları. Depo `Stickman-Story-Skill` (gizli). Ayrıntılar: `projeler/stickman.md`.
+- **İKİ KAPI** — Seçimli, bölümlü Instagram hikâye videoları (@ikikapisecimisen). Depo
+  `Video-MD-agents` (açık). Ayrıntılar: `projeler/iki-kapi.md`.
 
 ## Tercihler ve kararlar
 - "Bir şey yapma" dediğinde hiçbir şeye dokunma.
@@ -31,6 +36,10 @@
   (`projeler/kargola.md` > "Bekleyenler").
 - GTA klipleri: 2 iş yapıldı, 2. bölüm klibi onaylandı. Sıradaki: yeni videoda aynı film tarzıyla devam.
 
+- İKİ KAPI: EP03'ü elle yükle, 24–48 saat sonra istatistik + oy say, EP04'ü yaz.
+  Meta onayı bekliyor. **Token 21.01.2027'den önce yenilenmeli.**
+- Short Motoru: README notu ayrı dalda, main'e alınması onay bekliyor; KUR.cmd/KUR2.cmd aynı dosya.
+
 ## Tamamlananlar
 - 2026-11-30: Beyin sistemi kuruldu (CLAUDE.md + BEYIN.md).
 - 2026-11-30: ciftlik projesinin v0.23–v0.25 özeti beyne eklendi.
@@ -38,3 +47,4 @@
 - 2026-11-30: Kargola özeti (v0.1.0) beyne eklendi.
 - 2026-11-30: GTA 6 dublaj klipleri özeti beyne eklendi.
 - 2026-11-30: shorts deposu kontrol edildi, özeti beyne eklendi.
+- 2026-11-30: Stickman ve İKİ KAPI özetleri beyne eklendi.
