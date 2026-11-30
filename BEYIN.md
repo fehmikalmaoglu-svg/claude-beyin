@@ -14,6 +14,8 @@
   Şu an v0.1.0 erken erişim. Ayrıntılar: `projeler/kargola.md`.
 - **GTA 6 dublaj klipleri** — `D:\videolar` içindeki Türkçe dublaj bölümlerinden film tarzı kısa
   klipler (izinli). Depo yok. Ayrıntılar ve kullanıcının zevki: `projeler/gta-klipler.md`.
+- **Discord benzeri uygulama** — `D:\dc`. Arkadaşlarla sesli/görüntülü görüşme, ekran paylaşımı,
+  kanal/grup. Temel: Sharkord (MIT) üstüne geliştirme. Ayrıntılar: `projeler/discord.md`.
 
 ## Tercihler ve kararlar
 - "Bir şey yapma" dediğinde hiçbir şeye dokunma.
@@ -27,6 +29,8 @@
 - Kargola: v0.1.0 çıktı. Bekleyenler: "Üçüncü Firma (TBD)" adı, exe simgesi, ayrı kayıt klasörü
   (`projeler/kargola.md` > "Bekleyenler").
 - GTA klipleri: 2 iş yapıldı, 2. bölüm klibi onaylandı. Sıradaki: yeni videoda aynı film tarzıyla devam.
+- Discord (dc): Repo araştırıldı, Sharkord seçildi. Sıradaki: Sharkord'u `D:\dc`'ye alıp yerelde çalıştırmak
+  (`projeler/discord.md` > "Sıradaki işler").
 
 ## Tamamlananlar
 - 2026-11-30: Beyin sistemi kuruldu (CLAUDE.md + BEYIN.md).
@@ -34,3 +38,4 @@
 - 2026-11-30: Canlı Oyun Atölyesi özeti (v1.0.5–v1.0.6) beyne eklendi.
 - 2026-11-30: Kargola özeti (v0.1.0) beyne eklendi.
 - 2026-11-30: GTA 6 dublaj klipleri özeti beyne eklendi.
+- 2026-11-30: Discord benzeri uygulama (dc) özeti beyne eklendi.
