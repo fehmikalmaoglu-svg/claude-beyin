@@ -31,6 +31,17 @@ Bir projede çalışırken yalnızca o projenin deposunu `add_repo` ile oturuma 
 | `Stickman-Story-Skill` | gizli | Henüz tanımlanmadı (çöp adam hikâye skill'i?) |
 - GTA klipleri ve Discord (dc) için depo yok; dosyalar kullanıcının bilgisayarında (`D:\`).
 
+## Yararlı dış depolar (araçlar, skill'ler)
+Kullanıcının verdiği hazır araçlar. Gerektiğinde ilgili projede kullan.
+| Depo | Ne işe yarar | Nerede kullanılır |
+|---|---|---|
+| `obra/superpowers` | Claude Code skill kütüphanesi: planlama, TDD, hata ayıklama akışları | Tüm kod projeleri |
+| `upstash/context7` | Kütüphanelerin güncel belgelerini getiren MCP sunucusu | Godot (ciftlik, kargola), Electron (Canlı Oyun), dc |
+| `anthropics/skills` | Anthropic'in resmi skill'leri (docx, pdf, pptx, xlsx, skill yazma vb.) | Belge işleri, yeni skill yazımı (Stickman-Story-Skill) |
+| `microsoft/playwright-mcp` | Tarayıcıyı/arayüzü otomatik kullanma ve test etme MCP'si | Canlı Oyun (Electron arayüzü), dc (web arayüzü) |
+| `mattpocock/skills` | Matt Pocock'un Claude skill'leri (TypeScript ağırlıklı) | dc (Sharkord, TypeScript), Canlı Oyun |
+| `luongnv89/claude-howto` | Claude Code kullanım rehberi ve örnekleri | Kurulum/ayar soruları |
+
 ## Tercihler ve kararlar
 - "Bir şey yapma" dediğinde hiçbir şeye dokunma.
 - Büyük dosya/klasör silmeden önce boyutunu söyle ve onay al.
@@ -54,3 +65,4 @@ Bir projede çalışırken yalnızca o projenin deposunu `add_repo` ile oturuma 
 - 2026-11-30: GTA 6 dublaj klipleri özeti beyne eklendi.
 - 2026-11-30: Discord benzeri uygulama (dc) özeti beyne eklendi.
 - 2026-11-30: GitHub depoları listesi beyne eklendi.
+- 2026-11-30: Yararlı dış depolar (skill/MCP araçları) beyne eklendi.
