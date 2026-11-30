@@ -37,7 +37,7 @@
 - Öğretici 7 adım (karşılama, kamera, sipariş seç, topla, masa, paketle/gönder, kamyon); sağ üstte kart, atlanabilir.
 - Logo: "Hızlı kutu" (izometrik turuncu koli + hız çizgileri), `assets/logo/kargola_mark.svg`.
   Claude Design tuvali: https://claude.ai/artifact/RxPdR7g1KEZsXGud1xUjGq (A/B/C fikirleri + simge).
-  Exe/kurulum simgesi (`installer/kargola.ico`) henüz eski.
+  Exe/kurulum simgesi de yeni logo (`tools/make_icons.gd` SVG'den icon.png + kargola.ico üretir).
 
 ## Oyun kuralları
 - Kargo firmaları: Martı Kargo (sv. 1, mavi), Çınar Lojistik (sv. 2, yeşil),
