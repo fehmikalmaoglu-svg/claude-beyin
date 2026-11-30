@@ -63,5 +63,5 @@
 
 ## Bekleyenler
 - Kurulum imzasız (SmartScreen uyarısı).
-- Şimşek Ekspres adı, exe simgesi, ayrı kayıt klasörü ve grafik paketi kargola deposunda
-  commit edilmedi; yeni sürüm (v0.2.0) olarak da yayınlanmadı.
+- Şimşek Ekspres adı, exe simgesi, ayrı kayıt klasörü ve grafik paketi main'de (9676227) ama
+  henüz yeni sürüm (v0.2.0) olarak yayınlanmadı.
