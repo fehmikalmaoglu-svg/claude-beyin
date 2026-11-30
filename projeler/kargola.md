@@ -13,7 +13,10 @@
 - Tabela/etiket yazıları sığacak şekilde küçülür; okunaklı kargo etiketi
   (alıcı, şehir, firma, barkod).
 - Paketleme: ürünler kutuya ızgara düzeninde, işçi masanın kamera tarafında.
-- Işık: sis kapalı, AgX ton eşleme, zemine ışık düşüren spot lambalar,
+- Işık: sis kapalı, AgX ton eşleme, gökten gelen ortam ışığı ve yansıma (ProceduralSky, gün ışığıyla
+  renk değiştirir, arka plan düz renk), SSIL (Dengeli düşük / HD orta), kameraya göre değişen gölge
+  mesafesi (22–75 m), renge göre malzeme (metal parlak, karton/kauçuk mat; `Props.SURFACES`).
+  Maliyet ~+0,6 ms/kare. Zemine ışık düşüren spot lambalar,
   akşam ve alacakaranlık var. Güneş her karede biraz döner (gölgeler akıcı).
 - Toplayıcı robot sabit hızla, akıcı yürür.
 
@@ -50,12 +53,15 @@
   (testler → `build\windows\Kargola.exe` → `build\installer\...Kurulum.exe`)
   → yeni GitHub Release.
 
+## Kayıt klasörleri ve exe
+- Yayınlanan oyun: `%APPDATA%\Godot\app_userdata\Kargola`. Geliştirme (editör/komut satırı):
+  `%APPDATA%\Kargola-Gelistirme` (`project.godot` > `config/*_user_dir*.editor`).
+- Exe simgesi Godot'un kendisiyle yazılır (`application/modify_resources=true`, rcedit gerekmez).
+
 ## Doğrulama araçları (`tools/`)
 - `verify_ui.gd`, `verify_save_flow.gd`, `verify_truck_load.gd`, `perf_probe.gd`
 
 ## Bekleyenler
-- `Kargola.exe` simgesi hâlâ Godot simgesi (rcedit gerekiyor); kısayol ve
-  kurulumda Kargola simgesi var.
 - Kurulum imzasız (SmartScreen uyarısı).
-- Yayınlanan oyun ve geliştirme sürümü aynı kayıt klasörünü kullanıyor
-  (`%APPDATA%\Godot\app_userdata\Kargola`). Testte gerçek kayda dikkat.
+- Şimşek Ekspres adı, exe simgesi, ayrı kayıt klasörü ve grafik paketi kargola deposunda
+  commit edilmedi; yeni sürüm (v0.2.0) olarak da yayınlanmadı.
