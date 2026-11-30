@@ -20,6 +20,8 @@
   mesafesi (22–75 m), renge göre malzeme (metal parlak, karton/kauçuk mat; `Props.SURFACES`).
   Maliyet ~+0,6 ms/kare. Zemine ışık düşüren spot lambalar,
   akşam ve alacakaranlık var. Güneş her karede biraz döner (gölgeler akıcı).
+  Akşam iç mekân boğuklaşmaz: ortam ışığı ~0,26'da kalır, akşam gökün payı 0,65→0,3 düşer
+  (sıcak lamba tonu ağır basar). Kontrol: `tools/daylight_shots.gd` (HD, 10:00–19:00 görüntüleri).
 - Toplayıcı robot sabit hızla, akıcı yürür.
 
 ## Arayüz ve ayarlar
