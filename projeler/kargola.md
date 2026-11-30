@@ -3,7 +3,7 @@
 ## Temel bilgiler
 - Godot 4.7.2, GDScript. Yerel: `D:\e-ticaret`
 - Depo: `fehmikalmaoglu-svg/kargola` (gizli), dal `main`.
-- Testler: `godot --headless --path . --script res://tests/test_runner.gd` (95 test geçiyor).
+- Testler: `godot --headless --path . --script res://tests/test_runner.gd` (99 test geçiyor).
 - Şu anki sürüm: **v0.2.0** (GitHub Release, ön sürüm, kurulum 52,6 MB).
   Sürüm geçmişi: v0.1.0 ilk erken erişim; v0.2.0 grafik paketi (gök ışığı, SSIL, malzemeler,
   gölge mesafesi), Şimşek Ekspres, exe simgesi, ayrı geliştirme kayıt klasörü.
@@ -30,6 +30,14 @@
 - Kodla üretilmiş ses efektleri, ortam sesi, lo-fi müzik.
 - Üst barda TEDARİK kartı: en yakın tırın geliş saati ve geri sayım.
 - Sipariş listesi sırası: üzerinde çalışılan → yeni → rampadakiler.
+
+## Yeni oyuncu
+- Yeni oyunda profil ekranı: ad, karakter (erkek/kadın; kadında saç + at kuyruğu), depo adı (boşsa "<Ad> Kargo").
+  Depo adı duvar tabelasında ve üst barda. Profilsiz eski kayıtlarda da sorulur (öğreticisiz).
+- Öğretici 7 adım (karşılama, kamera, sipariş seç, topla, masa, paketle/gönder, kamyon); sağ üstte kart, atlanabilir.
+- Logo: "Hızlı kutu" (izometrik turuncu koli + hız çizgileri), `assets/logo/kargola_mark.svg`.
+  Claude Design tuvali: https://claude.ai/artifact/RxPdR7g1KEZsXGud1xUjGq (A/B/C fikirleri + simge).
+  Exe/kurulum simgesi (`installer/kargola.ico`) henüz eski.
 
 ## Oyun kuralları
 - Kargo firmaları: Martı Kargo (sv. 1, mavi), Çınar Lojistik (sv. 2, yeşil),

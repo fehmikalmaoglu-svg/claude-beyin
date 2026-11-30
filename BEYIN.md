@@ -29,8 +29,8 @@
 - Kargola (EN SON, 2026-11-30 devredildi): v0.2.0 GitHub'da ön sürüm olarak yayında (grafik paketi:
   gök ışığı + SSIL + malzemeler + kameraya göre gölge; 3. firma "Şimşek Ekspres"; exe simgesi;
   geliştirme sürümü `%APPDATA%\Kargola-Gelistirme` klasörünü kullanır). Depo `D:\e-ticaret`, main temiz,
-  etiket v0.2.0. 2026-11-30: akşam ışığı düzeltildi (main'de, henüz sürüm çıkmadı). Kurulum bilgisayarda
-  elle denenmedi. Sıradaki adım seçilmedi: seçenekler kurulumu deneme, kurulumu imzalama, v0.2.1 çıkarma.
+  etiket v0.2.0. 2026-11-30: akşam ışığı düzeltildi; yeni oyuncu profili (ad, erkek/kadın, depo adı) + 7 adımlı öğretici + logo (Claude Design: https://claude.ai/artifact/RxPdR7g1KEZsXGud1xUjGq) eklendi (main'de, henüz sürüm çıkmadı). Kurulum bilgisayarda
+  elle denenmedi. Sıradaki adım seçilmedi: seçenekler v0.3.0 çıkarma, logoyu exe/kurulum simgesine taşıma, kurulumu deneme, imzalama.
 - Beyin deposu: `BASLA.md` (komut listesi) sadece `claude/laughing-keller-klnuhz` dalında; main'de yok.
   Diğer dal `claude/brave-shannon-tlllm6` (Jöle Blok). Dallar main'de birleştirilmeli (onay bekliyor).
   (`projeler/kargola.md` > "Bekleyenler").
